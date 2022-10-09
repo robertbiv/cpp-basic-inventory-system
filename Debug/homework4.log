@@ -1,0 +1,3 @@
+﻿  homework4.cpp
+\\Mac\Home\Desktop\homework4\homework4\homework4.cpp(20,28): warning C4305: 'initializing': truncation from 'double' to 'float'
+  homework4.vcxproj -> \\Mac\Home\Desktop\homework4\Debug\homework4.exe
